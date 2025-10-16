@@ -48,7 +48,7 @@ public class UnoOnline
         {
             System.out.println("Passwords must have at least 8 characters");
             System.out.println("Passwords must have at least one special character");
-            System.out.println("Please enter your desired password:"); 
+            System.out.println("Please enter your desired password now:"); 
             
             password = sc.nextLine();
             int specialCharCount=0;
